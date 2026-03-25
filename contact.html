@@ -1,158 +1,254 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
-  <link rel="stylesheet" href="contact.css">
-  <title>Electronic Shop - Contact Us</title>
-</head>
-<body>
-  <header>
-    <div>
-      <h3>WELCOME TO OUR SHOP</h3>
-    </div>
-    <div class="login">
-      <a href="login.html"><i class="bx bx-log-in"></i>Login</a>
-      <a href="register.html"><i class="bx bx-log-in"></i>Register</a>
-    </div>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <link rel="stylesheet" href="contact.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    />
+    <title>Contact Us - Electronic Shop</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h3>WELCOME TO OUR SHOP</h3>
+      </div>
+      <div class="login">
+        <a href="login.html"><i class="bx bx-log-in"></i>Login</a>
+        <a href="register.html"><i class="bx bx-log-in"></i>Register</a>
+      </div>
+    </header>
 
-
-  
     <!-- Navbar -->
-  <div class="navbar">
-    <div class="navbar-section logo">
-      <h1><span>E</span>lectronic <span>Shop</span></h1>
-    </div>
+    <nav class="navbar">
+      <div class="navbar-section logo">
+        <h1><span>E</span>lectronic <span>Shop</span></h1>
+      </div>
 
-    <div class="navbar-section menu">
-      <ul class="navbar-ul">
+      <div class="navbar-section menu">
+        <ul class="navbar-ul">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">Product</a></li>
+          <li><a href="#">Category</a></li>
+          <li>
+            <a href="about.html">About <i class="bx bx-caret-down"></i></a>
+          </li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="navbar-section search">
+        <input type="text" placeholder="Search..." />
+        <button>Search</button>
+      </div>
+
+      <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="bx bx-menu"></i>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+        <h3>Menu</h3>
+        <button class="close-menu" id="closeMenu">&times;</button>
+      </div>
+      <ul class="mobile-nav-ul">
         <li><a href="index.html">Home</a></li>
-        <li><a href="">Product</a></li>
-        <li><a href="">Category</a></li>
-        <li>
-          <a href="">About <i class="bx bx-caret-down"></i></a>
-        </li>
+        <li><a href="#">Product</a></li>
+        <li><a href="#">Category</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
+      <div class="mobile-actions">
+        <a href="login.html" class="mobile-login"
+          ><i class="bx bx-log-in"></i> Login</a
+        >
+        <a href="register.html" class="mobile-register"
+          ><i class="bx bx-user-plus"></i> Register</a
+        >
+      </div>
     </div>
 
-    <div class="navbar-section search">
-      <input type="text" placeholder="Search..." />
-      <button>Search</button>
-    </div>
-  </div>
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        <h2>CONTACT US</h2>
 
-  <!-- Contact Section -->
-  <section class="contact-section">
-    <div class="contact-info">
-      <div class="contact-box">
-        <i class="fas fa-phone"></i>
-        <div>
-          <h3>Phone</h3>
-          <p>+00000000000000</p>
+        <div class="contact-info">
+          <div class="contact-box">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h3>Phone</h3>
+              <p>+1 234 567 8900</p>
+              <p>+1 234 567 8901</p>
+            </div>
+          </div>
+          <div class="contact-box">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h3>Email</h3>
+              <p>info@electronicshop.com</p>
+              <p>support@electronicshop.com</p>
+            </div>
+          </div>
+          <div class="contact-box">
+            <i class="fas fa-location-dot"></i>
+            <div>
+              <h3>Address</h3>
+              <p>123 Main Street, New York, NY 10001</p>
+              <p>United States</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <h3>Send Us a Message</h3>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="tel" id="phone" placeholder="Phone Number" />
+              </div>
+              <div class="form-group">
+                <input type="text" id="subject" placeholder="Subject" />
+              </div>
+            </div>
+            <div class="form-group">
+              <textarea
+                id="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="send-btn">Send Message</button>
+          </form>
         </div>
       </div>
-      <div class="contact-box">
-        <i class="fas fa-envelope"></i>
-        <div>
-          <h3>Email</h3>
-          <p>example@gmail.com</p>
-        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="map-section">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-73.985107684584!3d40.74844097932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1641234567890!5m2!1sen!2sus"
+        width="100%"
+        height="400"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+      ></iframe>
+    </div>
+
+    <!-- Features -->
+    <div class="features">
+      <div class="feature">
+        <i class="bx bxs-cart"></i>
+        <h3>Free Shopping</h3>
+        <p>On order over $1000</p>
       </div>
-      <div class="contact-box">
-        <i class="fas fa-location-dot"></i>
-        <div>
-          <h3>Address</h3>
-          <p>Karachi Sindh Pakistan</p>
-        </div>
+      <div class="feature">
+        <i class="bx bx-rotate-left"></i>
+        <h3>Free Returns</h3>
+        <p>Within 30 days</p>
+      </div>
+      <div class="feature">
+        <i class="bx bxs-truck"></i>
+        <h3>Fast Delivery</h3>
+        <p>World Wide</p>
+      </div>
+      <div class="feature">
+        <i class="bx bxs-like"></i>
+        <h3>Big Choice</h3>
+        <p>Of products</p>
       </div>
     </div>
 
-    <form class="contact-form">
-      <div class="input-row">
-        <div class="input-group">
-          <input type="text" id="name" placeholder=" Name">
-        </div>
-        <div class="input-group">
-          <input type="email" id="email" placeholder=" Email">
-        </div>
-        <div class="input-group">
-          <input type="text" id="phone" placeholder=" Phone">
-        </div>
-      </div>
-      <div class="input-group">
-        <textarea id="message" placeholder=" Message"></textarea>
-      </div>
-      <button type="submit" class="message-button">Send Message</button>
-    </form>
-  </section>
-
-  <!-- Subscribe Section -->
-  <div class="subscribe">
-    <h2>Subscribe To The Electronic Shop For Latest Updates</h2>
-    <div class="sub-input">
-      <input type="email" placeholder="Enter Your Email" />
-      <button>SUBSCRIBE</button>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-1">
-      <h3>Electronic Shop</h3>
-      <div class="footer2">
-        <p>Karachi</p>
-        <p>India</p>
-        <p>Pakistan</p>
-        <p>Phone: +123 456 7890</p>
-        <p>Email: electronicshop@mail.com</p>
+    <!-- Subscribe -->
+    <div class="subscribe">
+      <h2>Subscribe To The Electronic Shop For Latest upload.</h2>
+      <div class="subscribe-form">
+        <input type="email" placeholder="Enter Your Email" />
+        <button>SUBSCRIBE</button>
       </div>
     </div>
 
-    <div class="footer-1">
-      <h3>Useful Links</h3>
-      <div class="footer2">
-        <p>Home</p>
-        <p>About Us</p>
-        <p>Services</p>
-        <p>Terms of service</p>
-        <p>Privacy policy</p>
-      </div>
-    </div>
-
-    <div class="footer-1">
-      <h3>Our Services</h3>
-      <div class="footer2">
-        <p>PS5</p>
-        <p>Computer</p>
-        <p>Gaming Laptop</p>
-        <p>Mobile Phone</p>
-        <p>Gaming Gadget</p>
-      </div>
-    </div>
-
-    <div class="footer-1">
-      <h3>Our Social Networks</h3>
-      <div class="footer2">
-        <p>
-          Follow us on social media to stay updated with our latest products and offers.
-        </p>
-        <div class="footer-icons">
-          <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-          <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-          <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <a href="#" class="skype"><i class="bx bxl-skype"></i></a>
-          <a href="#" class="linkedin"><i class="bx bxl-linkedin-square"></i></a>
+    <!-- Footer -->
+    <footer>
+      <div class="footer-col">
+        <h3>Electronic Shop</h3>
+        <div class="footer-links">
+          <p>Karachi</p>
+          <p>India</p>
+          <p>Pakistan</p>
+          <p>Phone: +000000000000</p>
+          <p>Email: electronicshop@mail.com</p>
         </div>
       </div>
-    </div>
-    <div class="rights">
-      <h4>&copy; Copyright Electronic Shop. All Rights Reserved</h4>
-      <h4>Designed by AM <a href="#">coding</a></h4>
-    </div>
-  </footer>
-</body>
+
+      <div class="footer-col">
+        <h3>Useful Links</h3>
+        <div class="footer-links">
+          <p>Home</p>
+          <p>About Us</p>
+          <p>Services</p>
+          <p>Terms of service</p>
+          <p>Privacy policy</p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Our Services</h3>
+        <div class="footer-links">
+          <p>PS5</p>
+          <p>Computer</p>
+          <p>Gaming Laptop</p>
+          <p>Mobile Phone</p>
+          <p>Gaming Gadget</p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Our Social Networks</h3>
+        <div class="footer-links">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <div class="social-icons">
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+            <a href="#"><i class="bx bxl-facebook"></i></a>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+            <a href="#"><i class="bx bxl-skype"></i></a>
+            <a href="#"><i class="bx bxl-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; Copyright Electronic Shop. All Rights Reserved</p>
+        <p>Designed by AM <a href="#">coding</a></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>

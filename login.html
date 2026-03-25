@@ -1,13 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="log.css">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <link rel="stylesheet" href="log.css" />
     <link
-    href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-    rel="stylesheet"/>
-    <title>Document</title>
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Login - Electronic Shop</title>
   </head>
   <body>
     <header>
@@ -15,13 +19,15 @@
         <h3>WELCOME TO OUR SHOP</h3>
       </div>
       <div class="login">
-        <a href="login.html"><i class="bx bx-log-in"></i>Login</a>
+        <a href="login.html" class="active"
+          ><i class="bx bx-log-in"></i>Login</a
+        >
         <a href="register.html"><i class="bx bx-log-in"></i>Register</a>
       </div>
     </header>
 
     <!-- Navbar -->
-    <div class="navbar">
+    <nav class="navbar">
       <div class="navbar-section logo">
         <h1><span>E</span>lectronic <span>Shop</span></h1>
       </div>
@@ -29,10 +35,10 @@
       <div class="navbar-section menu">
         <ul class="navbar-ul">
           <li><a href="index.html">Home</a></li>
-          <li><a href="">Product</a></li>
-          <li><a href="">Category</a></li>
+          <li><a href="#">Product</a></li>
+          <li><a href="#">Category</a></li>
           <li>
-            <a href="">About <i class="bx bx-caret-down"></i></a>
+            <a href="about.html">About <i class="bx bx-caret-down"></i></a>
           </li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -42,57 +48,87 @@
         <input type="text" placeholder="Search..." />
         <button>Search</button>
       </div>
-    </div>
 
-  <main class="login-main">
-      <div class="login-container">
-          <div class="welcome-side">
-              <h2>Welcome Back!</h2>
-          </div>
-          
-          <div class="login-form">
-            <div class="login-form-text">
-              <h2>Account login</h2>
-            </div>
-              <p class="subtitle">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque, sequi.</p>
-              
-              <form>
-                  <div class="form-group">
-                      <input type="text" placeholder="User Name">
-                      <input type="password" placeholder="Password">
-                  </div>
-                  <div class="login-btn">
-                  <button>LOG IN</button>
-                </div>
-                  
-                  <p class="forgot-password">Forgot Password? <a href="#">Click</a></p>
-              </form>
-          </div>
+      <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="bx bx-menu"></i>
       </div>
-  </main>
-      
+    </nav>
 
-  <!-- ------------------------------------------------------------------------------------- -->
-
-
-  <div class="subscribe">
-    <h2>Subscribe To The Electronic Shop For Latest upload.</h2>
-    <div class="sub-input">
-      <input type="email" placeholder="Enter Your Email" />
-      <button>SUBSCRIBE</button>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+        <h3>Menu</h3>
+        <button class="close-menu" id="closeMenu">&times;</button>
+      </div>
+      <ul class="mobile-nav-ul">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Product</a></li>
+        <li><a href="#">Category</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a href="login.html" class="mobile-login"
+          ><i class="bx bx-log-in"></i> Login</a
+        >
+        <a href="register.html" class="mobile-register"
+          ><i class="bx bx-user-plus"></i> Register</a
+        >
+      </div>
     </div>
-  </div>
 
+    <!-- Login Main -->
+    <main class="login-main">
+      <div class="login-container">
+        <div class="welcome-side">
+          <h2>Welcome Back!</h2>
+        </div>
 
+        <div class="login-form">
+          <div class="login-form-header">
+            <h2>Account Login</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
 
+          <form id="loginForm">
+            <div class="form-group">
+              <input type="text" placeholder="Username or Email" required />
+            </div>
+            <div class="form-group">
+              <input type="password" placeholder="Password" required />
+            </div>
+            <div class="form-options">
+              <label class="remember">
+                <input type="checkbox" /> Remember me
+              </label>
+              <a href="#" class="forgot-password">Forgot Password?</a>
+            </div>
+            <button type="submit" class="login-btn">LOG IN</button>
+          </form>
 
+          <div class="register-link">
+            <p>
+              Don't have an account? <a href="register.html">Register here</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
 
-    <!-- ------------------------------------------------------------------------------ -->
+    <!-- Subscribe -->
+    <div class="subscribe">
+      <h2>Subscribe To The Electronic Shop For Latest upload.</h2>
+      <div class="subscribe-form">
+        <input type="email" placeholder="Enter Your Email" />
+        <button>SUBSCRIBE</button>
+      </div>
+    </div>
 
+    <!-- Footer -->
     <footer>
-      <div class="footer-1">
+      <div class="footer-col">
         <h3>Electronic Shop</h3>
-        <div class="footer2">
+        <div class="footer-links">
           <p>Karachi</p>
           <p>India</p>
           <p>Pakistan</p>
@@ -101,9 +137,9 @@
         </div>
       </div>
 
-      <div class="footer-1">
+      <div class="footer-col">
         <h3>Useful Links</h3>
-        <div class="footer2">
+        <div class="footer-links">
           <p>Home</p>
           <p>About Us</p>
           <p>Services</p>
@@ -112,9 +148,9 @@
         </div>
       </div>
 
-      <div class="footer-1">
+      <div class="footer-col">
         <h3>Our Services</h3>
-        <div class="footer2">
+        <div class="footer-links">
           <p>PS5</p>
           <p>Computer</p>
           <p>Gaming Laptop</p>
@@ -123,28 +159,26 @@
         </div>
       </div>
 
-      <div class="footer-1">
+      <div class="footer-col">
         <h3>Our Social Networks</h3>
-        <div class="footer2">
-          <p>
-            Lorem ipsum dolor sit amet consectetur <br />
-            adipisicing elit. Commodi, nostrum.
-          </p>
-          <div class="footer-icons">
-            <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-            <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-            <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-            <a href="#" class="skype"><i class="bx bxl-skype"></i></a>
-            <a href="#" class="linkedin"
-              ><i class="bx bxl-linkedin-square"></i
-            ></a>
+        <div class="footer-links">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <div class="social-icons">
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+            <a href="#"><i class="bx bxl-facebook"></i></a>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+            <a href="#"><i class="bx bxl-skype"></i></a>
+            <a href="#"><i class="bx bxl-linkedin"></i></a>
           </div>
         </div>
       </div>
-      <div class="rights">
-        <h4>&copy; Copyright Electronic Shop. All Rights Reserved</h4>
-        <h4>Designed by AM <a href="#">coding</a></h4>
+
+      <div class="footer-bottom">
+        <p>&copy; Copyright Electronic Shop. All Rights Reserved</p>
+        <p>Designed by AM <a href="#">coding</a></p>
       </div>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
